@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # =============================
-# CONFIG
+# CONFIG1
 # =============================
 SOURCE="/home/user1/MyData"
 DEST="/home/user1/backup"
